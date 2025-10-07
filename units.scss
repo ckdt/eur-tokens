@@ -1,0 +1,81 @@
+@use "sass:math";
+$font-family: "Museo Sans";
+
+$font-line-height-100: 20;
+$font-line-height-200: 24;
+$font-line-height-300: 32;
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-bold: 500;
+$font-weight-extrabold: 700;
+
+
+$font-scale-base: 1.0625rem; // 17px / 16
+$font-scale-ratio: 1.2;
+
+$font-scale-300: $font-scale-base * math.pow($font-scale-ratio, -2); // 2 steps down 11.81px
+$font-scale-400: $font-scale-base * math.pow($font-scale-ratio, -1); // 1 step down 14.17px;
+$font-scale-500: $font-scale-base * math.pow($font-scale-ratio, 0);  // base 17
+$font-scale-600: $font-scale-base * math.pow($font-scale-ratio, 1);  // 1 step up 20.39px
+$font-scale-700: $font-scale-base * math.pow($font-scale-ratio, 2);  // 2 steps up 24.48px;
+$font-scale-800: $font-scale-base * math.pow($font-scale-ratio, 3);  // 3 steps up 29.37px
+$font-scale-900: $font-scale-base * math.pow($font-scale-ratio, 4);  // 4 steps up 35.25px
+$font-scale-1000: $font-scale-base * math.pow($font-scale-ratio, 5); // 5 steps up 42.29px
+$font-scale-1100: $font-scale-base * math.pow($font-scale-ratio, 6); // 6 steps up 50.76px
+$font-scale-1200: $font-scale-base * math.pow($font-scale-ratio, 7); // 7 steps up 60.91px
+$font-scale-1300: $font-scale-base * math.pow($font-scale-ratio, 8); // 8 steps up 73.10px
+
+$spacing-none: 0rem;
+$spacing-100: 0.125rem;
+$spacing-200: 0.25rem;
+$spacing-300: 0.5rem;
+$spacing-400: 0.75rem;
+$spacing-500: 1rem;
+$spacing-550: 1.25rem;
+$spacing-600: 1.5rem;
+$spacing-700: 2rem;
+$spacing-800: 2.5rem;
+$spacing-900: 3rem;
+$spacing-1000: 3.5rem;
+$spacing-1100: 4rem;
+$spacing-1200: 4.5rem;
+$spacing-1300: 5rem;
+$spacing-1400: 6rem;
+$spacing-1500: 7rem;
+$spacing-1600: 7.5rem;
+
+$sizing-50: 0.25rem;
+$sizing-100: 0.5rem;
+$sizing-200: 1rem;
+$sizing-300: 1.25rem;
+$sizing-400: 1.5rem;
+$sizing-500: 2rem;
+$sizing-600: 2.5rem;
+$sizing-700: 3rem;
+$sizing-800: 3.5rem;
+$sizing-850: 4rem;
+$sizing-900: 4.5rem;
+$sizing-1000: 5rem;
+$sizing-1100: 5.5rem;
+$sizing-1200: 6rem;
+$sizing-1300: 7rem;
+$sizing-1400: 7.5rem;
+$sizing-1500: 8.25rem;
+$sizing-1600: 10.25rem;
+$sizing-1700: 11.25rem;
+$sizing-1800: 16rem;
+
+$radius-none: 0rem;
+$radius-100: 0.125rem;
+$radius-200: 0.25rem;
+$radius-300: 0.5rem;
+$radius-400: 0.75rem;
+$radius-500: 1rem;
+$radius-600: 1.5rem;
+
+$border-none: 0rem;
+$border-100: 0.0625rem;
+$border-200: 0.125rem;
+$border-300: 0.1875rem;
+$border-400: 0.25rem;

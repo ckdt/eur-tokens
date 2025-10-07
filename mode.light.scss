@@ -1,0 +1,192 @@
+// uses @colors
+$context: $context-corporate;
+
+$text-primary-on-100: $white;
+$text-primary-on-200: $white;
+$text-primary-on-900: $black-green-solid-1000;
+$text-primary-on-brand: $black-green-solid-1000;
+
+$text-primary-100: $black-green-solid-1000;
+$text-primary-200: $black-green-solid-1000;
+$text-primary-900: $white;
+$text-primary-brand: $white;
+
+$button-primary-background-100: $context;
+$button-primary-background-200: $context;
+$button-primary-background-900: $context;
+$button-primary-background-brand: $black-green-solid-1000;
+
+$button-primary-background-disabled-100: $grey-transparent-dark-900;
+$button-primary-background-disabled-200: $grey-transparent-dark-900;
+$button-primary-background-disabled-900: $grey-transparent-light-100;
+$button-primary-background-disabled-brand: $grey-transparent-dark-900;
+
+$button-primary-text-100: $white;
+$button-primary-text-200: $white;
+$button-primary-text-900: $white;
+$button-primary-text-brand: $white;
+
+$button-primary-text-hover-100: $white;
+$button-primary-text-hover-200: $white;
+$button-primary-text-hover-900: $white;
+$button-primary-text-hover-brand: $white;
+
+$button-primary-text-active-100: $white;
+$button-primary-text-active-200: $white;
+$button-primary-text-active-900: $white;
+$button-primary-text-active-brand: $white;
+
+$button-primary-text-disabled-100: $grey-transparent-dark-500;
+$button-primary-text-disabled-200: $grey-transparent-dark-500;
+$button-primary-text-disabled-900: $grey-transparent-light-500;
+$button-primary-text-disabled-brand: $grey-transparent-light-500;
+
+$button-primary-icon-100: $grey-transparent-light-800;
+$button-primary-icon-200: $grey-transparent-light-800;
+$button-primary-icon-900: $grey-transparent-light-800;
+$button-primary-icon-brand: $grey-transparent-light-800;
+
+$button-primary-icon-hover-100: $white;
+$button-primary-icon-hover-200: $white;
+$button-primary-icon-hover-900: $white;
+$button-primary-icon-hover-brand: $white;
+
+$button-primary-icon-active-100: $white;
+$button-primary-icon-active-200: $white;
+$button-primary-icon-active-900: $white;
+$button-primary-icon-active-brand: $white;
+
+$button-primary-icon-disabled-100: $grey-transparent-dark-500;
+$button-primary-icon-disabled-200: $grey-transparent-dark-500;
+$button-primary-icon-disabled-900: $grey-transparent-light-500;
+$button-primary-icon-disabled-brand: $grey-transparent-light-500;
+
+$button-secondary-background-100: $background-100;
+$button-secondary-background-200: $background-200;
+$button-secondary-background-900: $background-900;
+$button-secondary-background-brand: $background-brand;
+
+$button-secondary-background-hover-100: $warm-grey-400;
+$button-secondary-background-hover-200: $warm-grey-1000;
+$button-secondary-background-hover-900: $grey-transparent-light-100;
+$button-secondary-background-hover-brand: $grey-transparent-dark-900;
+
+$button-secondary-background-active-100: $warm-grey-400;
+$button-secondary-background-active-200: $warm-grey-1000;
+$button-secondary-background-active-900: $grey-transparent-light-100;
+$button-secondary-background-active-brand: $grey-transparent-dark-900;
+
+$button-secondary-background-disabled-100: $grey-transparent-dark-900;
+$button-secondary-background-disabled-200: $grey-transparent-dark-900;
+$button-secondary-background-disabled-900: $grey-transparent-light-100;
+$button-secondary-background-disabled-brand: $grey-transparent-dark-900;
+
+$button-secondary-text-100: $black-green-solid-1000;
+$button-secondary-text-200: $black-green-solid-1000;
+$button-secondary-text-900: $grey-transparent-light-900;
+$button-secondary-text-brand: $grey-transparent-light-900;
+
+$button-secondary-text-hover-100: $black-green-solid-1000;
+$button-secondary-text-hover-200: $black-green-solid-1000;
+$button-secondary-text-hover-900: $white;
+$button-secondary-text-hover-brand: $white;
+
+$button-secondary-text-active-100: $black-green-solid-1000;
+$button-secondary-text-active-200: $black-green-solid-1000;
+$button-secondary-text-active-900: $white;
+$button-secondary-text-active-brand: $white;
+
+$button-secondary-text-disabled-100: $grey-transparent-dark-500;
+$button-secondary-text-disabled-200: $grey-transparent-dark-500;
+$button-secondary-text-disabled-900: $grey-transparent-light-500;
+$button-secondary-text-disabled-brand: $grey-transparent-light-500;
+
+$button-secondary-icon-100: $context;
+$button-secondary-icon-200: $context;
+$button-secondary-icon-900: $context;
+$button-secondary-icon-brand: $grey-transparent-light-900;
+
+$button-secondary-icon-hover-100: $black-green-solid-1000;
+$button-secondary-icon-hover-200: $black-green-solid-1000;
+$button-secondary-icon-hover-900: $white;
+$button-secondary-icon-hover-brand: $white;
+
+$button-secondary-icon-active-100: $black-green-solid-1000;
+$button-secondary-icon-active-200: $black-green-solid-1000;
+$button-secondary-icon-active-900: $white;
+$button-secondary-icon-active-brand: $white;
+
+$button-secondary-icon-disabled-100: $grey-transparent-dark-500;
+$button-secondary-icon-disabled-200: $grey-transparent-dark-500;
+$button-secondary-icon-disabled-900: $grey-transparent-light-500;
+$button-secondary-icon-disabled-brand: $grey-transparent-light-500;
+
+$button-secondary-border-100: $context;
+$button-secondary-border-200: $context;
+$button-secondary-border-900: $context;
+$button-secondary-border-brand: $grey-transparent-dark-200;
+
+$button-secondary-border-hover-100: $context;
+$button-secondary-border-hover-200: $context;
+$button-secondary-border-hover-900: $context;
+$button-secondary-border-hover-brand: $grey-transparent-dark-200;
+
+$button-secondary-border-active-100: $context;
+$button-secondary-border-active-200: $context;
+$button-secondary-border-active-900: $context;
+$button-secondary-border-active-brand: $grey-transparent-dark-200;
+
+$button-secondary-border-disabled-100: $grey-transparent-dark-800;
+$button-secondary-border-disabled-200: $grey-transparent-dark-800;
+$button-secondary-border-disabled-900: $grey-transparent-light-200;
+$button-secondary-border-disabled-brand: $grey-transparent-dark-800;
+
+$background-100: $white;
+$background-200: $warm-grey-500 (sand);
+$background-900: $black-green-solid-1000;
+$background-brand: $context;
+
+$background-hover-100: $white;
+$background-hover-200: $warm-grey-500 (sand);
+$background-hover-900: $black-green-solid-1000;
+$background-hover-brand: $context;
+
+$background-active-100: $white;
+$background-active-200: $warm-grey-500 (sand);
+$background-active-900: $black-green-solid-1000;
+$background-active-brand: $context;
+
+$background-disabled-100: $white;
+$background-disabled-200: $warm-grey-500 (sand);
+$background-disabled-900: $black-green-solid-1000;
+$background-disabled-brand: $context;
+
+$text-secondary-100: $black-green-solid-800;
+$text-secondary-200: $black-green-solid-800;
+$text-secondary-900: $grey-transparent-light-800;
+$text-secondary-brand: $grey-transparent-light-800;
+
+$focus-100: $black-green-solid-1000;
+$focus-200: $black-green-solid-1000;
+$focus-900: $white;
+$focus-brand: $white;
+
+$focus-inset-100: $background-100;
+$focus-inset-200: $background-200;
+$focus-inset-900: $background-900;
+$focus-inset-brand: $background-brand;
+
+$icon-primary-on-100: $white;
+$icon-primary-on-200: $white;
+$icon-primary-on-900: $black-green-solid-1000;
+$icon-primary-on-brand: $black-green-solid-1000;
+
+$icon-primary-100: $black-green-solid-1000;
+$icon-primary-200: $black-green-solid-1000;
+$icon-primary-900: $white;
+$icon-primary-brand: $white;
+
+$icon-secondary-100: $black-green-solid-800;
+$icon-secondary-200: $black-green-solid-800;
+$icon-secondary-900: $grey-transparent-light-800;
+$icon-secondary-brand: $grey-transparent-light-800;
