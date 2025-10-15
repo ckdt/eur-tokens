@@ -2,16 +2,6 @@ $white: #FFFFFF;
 $black: #000000;
 $transparent: rgba(255, 255, 255, 0.00);
 
-$grey-solid-900: #E5E5E5;
-$grey-solid-800: #CCCCCC;
-$grey-solid-700: #B2B2B2;
-$grey-solid-600: #999999;
-$grey-solid-500: #808080;
-$grey-solid-400: #666666;
-$grey-solid-300: #4D4D4D;
-$grey-solid-200: #333333;
-$grey-solid-100: #1A1A1A;
-
 $grey-transparent-light-900: rgba(255, 255, 255, 0.90);
 $grey-transparent-light-800: rgba(255, 255, 255, 0.80);
 $grey-transparent-light-700: rgba(255, 255, 255, 0.70);
@@ -32,6 +22,16 @@ $grey-transparent-dark-300: rgba(0, 0, 0, 0.70);
 $grey-transparent-dark-200: rgba(0, 0, 0, 0.80);
 $grey-transparent-dark-100: rgba(0, 0, 0, 0.90);
 
+$grey-solid-900: #E5E5E5;
+$grey-solid-800: #CCCCCC;
+$grey-solid-700: #B2B2B2;
+$grey-solid-600: #999999;
+$grey-solid-500: #808080;
+$grey-solid-400: #666666;
+$grey-solid-300: #4D4D4D;
+$grey-solid-200: #333333;
+$grey-solid-100: #1A1A1A;
+
 $warm-grey-1000: #E3DAD8;
 $warm-grey-500 (sand): #F8F4ED;
 $warm-grey-400: #F4F0EF;
@@ -40,13 +40,13 @@ $warm-grey-100: #FCFBFB;
 
 $bright-green-900: #0C8066;
 $bright-green-1000: #42AC95;
-$black-green-solid-1000: #002328;
 
 $warm-green-1000: #296166;
 $warm-green-400: #225053;
 $warm-green-200: #16393B;
 $warm-green-100: #122E30;
 
+$black-green-solid-1000: #002328;
 $black-green-solid-900: #19393E;
 $black-green-solid-800: #334F53;
 $black-green-solid-700: #4C6569;
@@ -74,9 +74,9 @@ $semantic-red-solid-700: #AF1820;
 $semantic-red-solid-900: #660B0F;
 $semantic-red-transparent-200: rgba(218, 30, 40, 0.20);
 $semantic-red-transparent-500: rgba(218, 30, 40, 0.50);
-$semantic-orange-solid-08: #FFF5EE;
+
 $semantic-yellow-500: #FEDC69;
-$semantic-green-solid-08: #D3ECDA;
+
 $semantic-blue-solid-200: #CFDFFF;
 $semantic-blue-solid-300: #7FA8F7;
 $semantic-blue-solid-500: #0E61FE;
@@ -84,6 +84,8 @@ $semantic-blue-solid-700: #014DDB;
 $semantic-blue-solid-900: #0239A2;
 $semantic-blue-transparent-200: rgba(14, 97, 254, 0.20);
 $semantic-blue-transparent-500: rgba(14, 97, 254, 0.50);
+
+$semantic-green-solid-08: #D3ECDA;
 $semantic-green-solid-200: #D3ECDA;
 $semantic-green-solid-300: #91D0A3;
 $semantic-green-solid-500: #24A147;
@@ -91,6 +93,8 @@ $semantic-green-solid-700: #1B7935;
 $semantic-green-solid-900: #175829;
 $semantic-green-transparent-200: rgba(36, 161, 71, 0.20);
 $semantic-green-transparent-500: rgba(36, 161, 71, 0.50);
+
+$semantic-orange-solid-08: #FFF5EE;
 $semantic-orange-solid-200: #FFE6D5;
 $semantic-orange-solid-300: #FFC195;
 $semantic-orange-solid-500: #FF832C;
@@ -98,6 +102,7 @@ $semantic-orange-solid-700: #F56500;
 $semantic-orange-solid-900: #793606;
 $semantic-orange-transparent-200: rgba(255, 131, 44, 0.20);
 $semantic-orange-transparent-500: rgba(255, 131, 44, 0.50);
+
 $semantic-legacy-red: #C94229;
 $semantic-legacy-yellow: #F5D76E;
 $semantic-legacy-green: #00B969;
