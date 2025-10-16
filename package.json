@@ -1,0 +1,12 @@
+{
+  "name": "eur-tokens",
+  "version": "0.0.1",
+  "description": "Design System Tokens for Erasmus University Rotterdam",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckdt/eur-tokens.git"
+  },
+  "author": "Ronny Wieckardt",
+  "license": "MIT"
+}
