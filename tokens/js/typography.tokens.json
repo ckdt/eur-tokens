@@ -1,0 +1,118 @@
+{
+  "font-size": {
+    "5xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.1100}",
+        "Mobile": "{font.scale.1100}"
+      }
+    },
+    "3xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.900}",
+        "Mobile": "{font.scale.900}"
+      }
+    },
+    "4xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.1000}",
+        "Mobile": "{font.scale.1000}"
+      }
+    },
+    "xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.700}",
+        "Mobile": "{font.scale.700}"
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.600}",
+        "Mobile": "{font.scale.600}"
+      }
+    },
+    "6xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.1200}",
+        "Mobile": "{font.scale.1200}"
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.500}",
+        "Mobile": "{font.scale.500}"
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.400}",
+        "Mobile": "{font.scale.400}"
+      }
+    },
+    "7xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.1300}",
+        "Mobile": "{font.scale.1300}"
+      }
+    },
+    "2xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.800}",
+        "Mobile": "{font.scale.800}"
+      }
+    },
+    "xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.300}",
+        "Mobile": "{font.scale.300}"
+      }
+    },
+    "highlight-title": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.scale.1000}",
+        "Mobile": "{font.scale.800}"
+      }
+    }
+  },
+  "font-weight": {
+    "extrabold": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.weight.extrabold}",
+        "Mobile": "{font.weight.extrabold}"
+      }
+    },
+    "bold": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.weight.bold}",
+        "Mobile": "{font.weight.bold}"
+      }
+    },
+    "regular": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.weight.regular}",
+        "Mobile": "{font.weight.regular}"
+      }
+    },
+    "light": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{font.weight.light}",
+        "Mobile": "{font.weight.light}"
+      }
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "border": {
+    "menu-border": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{border.200}",
+        "Mobile": "{border.200}"
+      }
+    },
+    "focusring": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{border.300}",
+        "Mobile": "{border.200}"
+      }
+    }
+  },
+  "sizing": {
+    "6xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.1000}",
+        "Mobile": "{sizing.1000}"
+      }
+    },
+    "2xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.700}",
+        "Mobile": "{sizing.700}"
+      }
+    },
+    "xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.600}",
+        "Mobile": "{sizing.600}"
+      }
+    },
+    "3xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.800}",
+        "Mobile": "{sizing.800}"
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.500}",
+        "Mobile": "{sizing.500}"
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.300}",
+        "Mobile": "{sizing.300}"
+      }
+    },
+    "4xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.850}",
+        "Mobile": "{sizing.850}"
+      }
+    },
+    "xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.200}",
+        "Mobile": "{sizing.200}"
+      }
+    },
+    "3xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.50}",
+        "Mobile": "{sizing.50}"
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.400}",
+        "Mobile": "{sizing.400}"
+      }
+    },
+    "2xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.100}",
+        "Mobile": "{sizing.100}"
+      }
+    },
+    "5xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.900}",
+        "Mobile": "{sizing.900}"
+      }
+    }
+  },
+  "spacing": {
+    "2xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.800}",
+        "Mobile": "{spacing.800}"
+      }
+    },
+    "xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.700}",
+        "Mobile": "{spacing.700}"
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.600}",
+        "Mobile": "{spacing.600}"
+      }
+    },
+    "4xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.1000}",
+        "Mobile": "{spacing.1000}"
+      }
+    },
+    "3xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.100}",
+        "Mobile": "{spacing.100}"
+      }
+    },
+    "2xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.200}",
+        "Mobile": "{spacing.200}"
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.500}",
+        "Mobile": "{spacing.500}"
+      }
+    },
+    "3xl": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.900}",
+        "Mobile": "{spacing.900}"
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.400}",
+        "Mobile": "{spacing.400}"
+      }
+    },
+    "xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.300}",
+        "Mobile": "{spacing.300}"
+      }
+    }
+  },
+  "navbar": {
+    "brand-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.900}",
+        "Mobile": "{spacing.500}"
+      }
+    },
+    "item-max-height": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.1100}",
+        "Mobile": "{sizing.850}"
+      }
+    },
+    "item-min-width": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{sizing.1700}",
+        "Mobile": "{sizing.800}"
+      }
+    },
+    "item-gap": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.400}",
+        "Mobile": "{spacing.400}"
+      }
+    },
+    "item-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.700}",
+        "Mobile": "{spacing.500}"
+      }
+    }
+  },
+  "menu": {
+    "submenu-backbutton": {
+      "$type": "boolean",
+      "$value": {
+        "Desktop": false,
+        "Mobile": true
+      }
+    },
+    "submenuitem-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.200}",
+        "Mobile": "{spacing.200}"
+      }
+    },
+    "submenulist-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.600}",
+        "Mobile": "{spacing.600}"
+      }
+    },
+    "submenu-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.600}",
+        "Mobile": "{spacing.600}"
+      }
+    },
+    "submenu-width": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 420,
+        "Mobile": 360
+      }
+    },
+    "description-max-width": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 352,
+        "Mobile": 312
+      }
+    },
+    "menuitem-max-width": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 832,
+        "Mobile": 360
+      }
+    },
+    "menuitem-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.600}",
+        "Mobile": "{spacing.500}"
+      }
+    },
+    "menulist-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.none}",
+        "Mobile": "{spacing.none}"
+      }
+    },
+    "menu-spacing": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.1300}",
+        "Mobile": "{spacing.500}"
+      }
+    }
+  },
+  "radius": {
+    "button": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.200}",
+        "Mobile": "{radius.200}"
+      }
+    },
+    "image": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.100}",
+        "Mobile": "{radius.100}"
+      }
+    },
+    "video": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.100}",
+        "Mobile": "{radius.100}"
+      }
+    },
+    "chip": {
+      "rd": {
+        "$type": "number",
+        "$value": {
+          "Desktop": 99999,
+          "Mobile": 99999
+        }
+      },
+      "sq": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{radius.100}",
+          "Mobile": "{radius.100}"
+        }
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.600}",
+        "Mobile": "{spacing.600}"
+      }
+    },
+    "2xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.200}",
+        "Mobile": "{spacing.200}"
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.400}",
+        "Mobile": "{spacing.400}"
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.500}",
+        "Mobile": "{spacing.600}"
+      }
+    },
+    "xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.300}",
+        "Mobile": "{spacing.300}"
+      }
+    },
+    "3xs": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.100}",
+        "Mobile": "{spacing.100}"
+      }
+    },
+    "table": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{radius.200}",
+        "Mobile": "{radius.200}"
+      }
+    }
+  },
+  "table": {
+    "border": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 0,
+        "Mobile": 0
+      }
+    },
+    "roomy": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.800}",
+        "Mobile": "{spacing.800}"
+      }
+    },
+    "default": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.500}",
+        "Mobile": "{spacing.500}"
+      }
+    },
+    "row-gap": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 1,
+        "Mobile": 1
+      }
+    },
+    "none": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 0,
+        "Mobile": 0
+      }
+    },
+    "column-gap": {
+      "$type": "number",
+      "$value": {
+        "Desktop": 0,
+        "Mobile": 0
+      }
+    },
+    "thight": {
+      "$type": "number",
+      "$value": {
+        "Desktop": "{spacing.300}",
+        "Mobile": "{spacing.300}"
+      }
+    }
+  },
+  "site-max-width": {
+    "$type": "number",
+    "$value": {
+      "Desktop": 1295,
+      "Mobile": 393
+    }
+  },
+  "device-width": {
+    "$type": "number",
+    "$value": {
+      "Desktop": 1440,
+      "Mobile": 393
+    }
+  }
+}

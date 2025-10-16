@@ -1,0 +1,11 @@
+{
+  "name": "eur-tokens",
+  "timestamp": "2025-10-16T00:00:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "keywords": ["University Rotterdam", "EUR", "design", "tokens"],
+  "homepage": "https://github.com/ckdt/eur-tokens",
+  "tokens": [],
+  "template": {
+    "note": "Use this object as a template for adding EUR-pegged tokens into the tokens array."
+  }
+}

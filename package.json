@@ -1,12 +1,18 @@
 {
-  "name": "eur-tokens",
-  "version": "0.0.1",
-  "description": "Design System Tokens for Erasmus University Rotterdam",
+  "name": "@ckdt/eur-tokens",
+  "version": "1.0.0",
+  "description": "Design system tokens for Erasmus University Rotterdam — SCSS and json exports generated from Figma.",
   "main": "index.js",
+  "files": [
+    "tokens/"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ckdt/eur-tokens.git"
   },
-  "author": "Ronny Wieckardt",
-  "license": "MIT"
+  "author": "Ronny Wieckardt (CKDT)",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
 }
