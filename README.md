@@ -8,5 +8,5 @@ Geëxporteerd vanuit Figma in **SCSS** en **JSON** formaat, zodat zowel designer
 ## 📦 Installatie
 
 ```bash
-npm install @eurdesign/tokens
+npm install @ckdt/eur-tokens
 ```
