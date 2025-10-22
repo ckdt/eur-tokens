@@ -83,6 +83,63 @@
         "Desktop": "{font.scale.1000}",
         "Mobile": "{font.scale.800}"
       }
+    },
+    "text": {
+      "list__item": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{font-size.md}",
+          "Mobile": "{font-size.sm}"
+        }
+      },
+      "intro": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{font.scale.600}",
+          "Mobile": "{font.scale.600}"
+        }
+      },
+      "title": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{font.scale.900}",
+          "Mobile": "{font.scale.800}"
+        }
+      }
+    },
+    "navbar": {
+      "menu": {
+        "description": {
+          "$type": "number",
+          "$value": {
+            "Desktop": "{font.scale.500}",
+            "Mobile": "{font.scale.500}"
+          }
+        },
+        "label-xxl": {
+          "$type": "number",
+          "$value": {
+            "Desktop": "{font.scale.1100}",
+            "Mobile": "{font.scale.800}"
+          }
+        },
+        "label-m": {
+          "$type": "number",
+          "$value": {
+            "Desktop": "{font.scale.500}",
+            "Mobile": "{font.scale.500}"
+          }
+        }
+      },
+      "item": {
+        "label": {
+          "$type": "number",
+          "$value": {
+            "Desktop": "{font.scale.500}",
+            "Mobile": "{font.scale.500}"
+          }
+        }
+      }
     }
   },
   "font-weight": {
@@ -112,6 +169,15 @@
       "$value": {
         "Desktop": "{font.weight.light}",
         "Mobile": "{font.weight.light}"
+      }
+    },
+    "text": {
+      "title--xl": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{font.weight.bold}",
+          "Mobile": "{font.weight.regular}"
+        }
       }
     }
   }

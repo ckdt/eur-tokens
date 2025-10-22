@@ -171,42 +171,69 @@
         "Desktop": "{spacing.300}",
         "Mobile": "{spacing.300}"
       }
+    },
+    "text": {
+      "block": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.xl}",
+          "Mobile": "{spacing.lg}"
+        }
+      },
+      "title": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.xs}",
+          "Mobile": "{spacing.xs}"
+        }
+      },
+      "paragraph": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.md}",
+          "Mobile": "{spacing.md}"
+        }
+      }
     }
   },
   "navbar": {
-    "brand-spacing": {
-      "$type": "number",
-      "$value": {
-        "Desktop": "{spacing.900}",
-        "Mobile": "{spacing.500}"
+    "brand": {
+      "space": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.900}",
+          "Mobile": "{spacing.500}"
+        }
       }
     },
-    "item-max-height": {
-      "$type": "number",
-      "$value": {
-        "Desktop": "{sizing.1100}",
-        "Mobile": "{sizing.850}"
-      }
-    },
-    "item-min-width": {
-      "$type": "number",
-      "$value": {
-        "Desktop": "{sizing.1700}",
-        "Mobile": "{sizing.800}"
-      }
-    },
-    "item-gap": {
-      "$type": "number",
-      "$value": {
-        "Desktop": "{spacing.400}",
-        "Mobile": "{spacing.400}"
-      }
-    },
-    "item-spacing": {
-      "$type": "number",
-      "$value": {
-        "Desktop": "{spacing.700}",
-        "Mobile": "{spacing.500}"
+    "item": {
+      "max-height": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{sizing.1100}",
+          "Mobile": "{sizing.850}"
+        }
+      },
+      "min-width": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{sizing.1700}",
+          "Mobile": "{sizing.800}"
+        }
+      },
+      "gap": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.400}",
+          "Mobile": "{spacing.400}"
+        }
+      },
+      "space": {
+        "$type": "number",
+        "$value": {
+          "Desktop": "{spacing.700}",
+          "Mobile": "{spacing.500}"
+        }
       }
     }
   },
