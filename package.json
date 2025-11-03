@@ -1,6 +1,6 @@
 {
   "name": "@ckdt/eur-tokens",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Design system tokens for Erasmus University Rotterdam — SCSS and json exports generated from Figma.",
   "main": "index.js",
   "files": [
