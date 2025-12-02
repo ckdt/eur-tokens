@@ -1,4 +1,5 @@
 /* Mode - Dark uses @colors */
+@use "./colors" as *;
 $context: $context-corporate;
 $text-primary-on-100: $black-green-solid-1000;
 $text-primary-on-200: $black-green-solid-1000;

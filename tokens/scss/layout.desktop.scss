@@ -1,18 +1,21 @@
-/* Layout - Desktop uses @units */
+/* Layout - Desktop uses @units.scss */
 $border-focusring: $border-300;
-$radius-button: $radius-200;
-$radius-table: $radius-200;
-$radius-image: $radius-100;
-$radius-video: $radius-100;
 $border-menu-border: $border-200;
-$radius-chip-rd: 99999px;
-$radius-chip-sq: $radius-100;
+
 $radius-3xs: $radius-100;
 $radius-2xs: $radius-200;
 $radius-xs: $radius-300;
 $radius-sm: $radius-400;
 $radius-md: $radius-500;
 $radius-lg: $radius-600;
+
+$radius-button: $radius-200;
+$radius-table: $radius-200;
+$radius-image: $radius-100;
+$radius-video: $radius-100;
+$radius-chip-rd: 99999px;
+$radius-chip-sq: $radius-100;
+
 $sizing-3xs: $sizing-50;
 $sizing-2xs: $sizing-100;
 $sizing-xs: $sizing-200;
@@ -25,12 +28,8 @@ $sizing-3xl: $sizing-800;
 $sizing-4xl: $sizing-850;
 $sizing-5xl: $sizing-900;
 $sizing-6xl: $sizing-1000;
+
 $spacing-3xs: $spacing-100;
-$navbar-item-space: $spacing-700;
-$navbar-item-gap: $spacing-400;
-$navbar-item-max-height: $sizing-1100;
-$navbar-item-min-width: $sizing-1700;
-$navbar-brand-space: $spacing-900;
 $spacing-2xs: $spacing-200;
 $spacing-xs: $spacing-300;
 $spacing-sm: $spacing-400;
@@ -40,6 +39,21 @@ $spacing-xl: $spacing-700;
 $spacing-2xl: $spacing-800;
 $spacing-3xl: $spacing-900;
 $spacing-4xl: $spacing-1000;
+$spacing-5xl: $spacing-1100;
+$spacing-6xl: $spacing-1200;
+$spacing-7xl: $spacing-1300;
+
+$spacing-text-block: $spacing-xl;
+$spacing-text-title: $spacing-xs;
+$spacing-text-paragraph: $spacing-md;
+$spacing-breakout: $spacing-600;
+
+$navbar-item-space: $spacing-700;
+$navbar-item-gap: $spacing-400;
+$navbar-item-max-height: $sizing-1100;
+$navbar-item-min-width: $sizing-1700;
+$navbar-brand-space: $spacing-900;
+
 $menu-menu-spacing: $spacing-1300;
 $menu-menulist-spacing: $spacing-none;
 $menu-menuitem-spacing: $spacing-600;
@@ -50,6 +64,7 @@ $menu-submenu-spacing: $spacing-600;
 $menu-submenulist-spacing: $spacing-600;
 $menu-submenuitem-spacing: $spacing-200;
 $menu-submenu-backbutton: false;
+
 $table-none: 0px;
 $table-thight: $spacing-300;
 $table-default: $spacing-500;
@@ -57,8 +72,24 @@ $table-roomy: $spacing-800;
 $table-column-gap: 0px;
 $table-row-gap: 1px;
 $table-border: 0px;
+
 $device-width: 1440px;
-$site-max-width: 1295px;
-$spacing-text-block: $spacing-xl;
-$spacing-text-title: $spacing-xs;
-$spacing-text-paragraph: $spacing-md;
+$site-max-width: 1296px;
+$grid-width-max: $site-max-width;
+$grid-width-breakout-max: 1344px;
+$grid-width-breakout-whole: 1344px;
+$grid-width-breakout-three-quarters: 1008px;
+$grid-width-breakout-two-thirds: 944px;
+$grid-width-breakout-half: 672px;
+$grid-width-breakout-third: 448px;
+$grid-width-breakout-quarter: 336px;
+$grid-width-breakout-sixth: 224px;
+$grid-width-whole: 1296px;
+$grid-width-three-quarters: 960px;
+$grid-width-two-thirds: 848px;
+$grid-width-half: 624px;
+$grid-width-third: 400px;
+$grid-width-quarter: 288px;
+$grid-width-sixth: 176px;
+$grid-gutter-none: 0px;
+$grid-gutter-md: $spacing-3xl;

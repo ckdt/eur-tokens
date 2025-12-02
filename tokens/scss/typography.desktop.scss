@@ -1,10 +1,11 @@
-/* Typography - Desktop uses @units */
-$font-size-xs: $font-scale-300;
+/* Typography - Desktop uses @units.scss*/
 $font-weight-light: $font-weight-light;
 $font-weight-regular: $font-weight-regular;
 $font-weight-bold: $font-weight-bold;
 $font-weight-extrabold: $font-weight-extrabold;
 $font-weight-text-title--xl: $font-weight-bold;
+
+$font-size-xs: $font-scale-300;
 $font-size-sm: $font-scale-400;
 $font-size-md: $font-scale-500;
 $font-size-lg: $font-scale-600;
@@ -15,10 +16,12 @@ $font-size-4xl: $font-scale-1000;
 $font-size-5xl: $font-scale-1100;
 $font-size-6xl: $font-scale-1200;
 $font-size-7xl: $font-scale-1300;
-$font-size-highlight-title: $font-scale-1000;
+
 $font-size-text-intro: $font-scale-600;
+$font-size-highlight-title: $font-scale-1000;
 $font-size-text-list__item: $font-size-md;
 $font-size-text-title: $font-scale-900;
+$font-size-text-section-head: $font-scale-1000;
 $font-size-navbar-item-label: $font-scale-500;
 $font-size-navbar-menu-label-m: $font-scale-500;
 $font-size-navbar-menu-label-xxl: $font-scale-1100;

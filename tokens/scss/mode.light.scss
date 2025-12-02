@@ -1,4 +1,6 @@
 /* Mode - Light uses @colors */ 
+@use "./colors" as *;
+
 $context: $context-corporate;
 $text-primary-on-100: $white;
 $text-primary-on-200: $white;
